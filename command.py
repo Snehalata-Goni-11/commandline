@@ -1,0 +1,8 @@
+name=input("Enter the name:")
+usn=input("Enter the usn number:")
+div=input("Enter the Division:")
+subject=input("Enter the subject:")
+print("Name:",name)
+print("Usn:",usn)
+print("Div:",div)
+print("Sub:",subject)
